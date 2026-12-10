@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gil-bert's Line-Flying Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h1>Gil-bert's Line-Flying Adventure</h1>
+
+<h2>Description</h2>
+<p> Welcome to Gil-bert's Line-Flying Adventure! We took inspiration from the arcade-style game <i>Flappy Bird</i> ! It's designed to test your reflexes and hand-eye coordination. Your goal is to navigate the fish through the obstacles and collect as many bait as possible without getting caught by the fishing lines. Are you ready to test your skills?
+</p>
+<hr>
+
+<h3>Game</h3>
+<p>Press the space bar, the w key, or the up arrow key to start the game or press the button! Restart the game by pressing the space bar, the w key, or the up arrow key again.
+<br><a href="index.html" class="button-class">Go to Game</a>
+<br><canvas id="board" width="360" height="640"></canvas>
+<script>document.addEventListener("keydown", (event) => {
+  const gameKeys = [" ", "Spacebar", "ArrowUp", "w", "W"];
+  if (gameKeys.includes(event.key) || event.code === "Space" || event.code === "ArrowUp" || event.code === "KeyW") {
+    event.preventDefault();
+  }
+});
+</script>
+<script src="FishGame.js"></script>
+</p>
+<hr>
+
+<h4>Instructions</h4>
+<div class="instruction-step">
+  <p><b>To Start</b><br>
+  Press the space bar, the w key, or the up arrow key to start the game!</p>
+  <div class="instruction-media">
+    <img src="To Start.png" alt="Controls to Start the Game">
+  </div>
+</div>
+
+<div class="instruction-step">
+  <p><b>Controls</b><br>
+  Use the space bar, the w key, or the up arrow key to move the fish up. Do your best to eat the worms, but make sure to avoid the fishing lines! The game ends once the fish sinks to the bottom or touches the fishing hook. To reset the game, press the space bar, the w key, or the up arrow key again.</p>
+  <div class="instruction-media">
+    <img src="Game Over.png" alt="Game Over">
+  </div>
+</div>
+
+<div class="instruction-step">
+  <p><b>Score</b><br>
+  Collecting the worms will increase your score! Once you reach a score of 10, the background will change to a new level!</p>
+  <div class="instruction-media instruction-media--two">
+    <img src="Worms.png" alt="Collect Worms">
+    <img src="Score.png" alt="Score Display">
+  </div>
+</div>
+<hr>
+
+<h5>Demo</h5>
+<p>Watch this short demo to see the game in action!
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GrcjLio0Fb4?si=rIxSAuxWhYV6OgPD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</p>
+<hr>
+
+<p>
+Credits <br>
+<ul>
+    <li>The demo video was recorded using OBS Studio</li>
+    <li>This website is hosted by Neocities.org</li>
+    <li>The game was developped by Hugo Ye</li>
+    <li>The game was designed by Marquish Umali</li>
+    <li>The website was created by Lilian Mah</li><br>
+</ul>
+</p>
+
+</body>
+
+<footer class="main-footer">
+    <p>&copy; 2026 | Lilian Mah, Hugo Ye, & Marquish Umali</p>
+</footer>
+
+</html>
